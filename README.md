@@ -16,7 +16,8 @@ A lightweight FiveM client script for GTA V. When you hop out of your car and wa
 ## 🎬 See it in action
 
 Watch the script in action — my own video, "self made npc car delivery script":
-[▶️ Watch on YouTube](https://youtu.be/a5n18_CbtiQ?si=SABjDidyb42jp09Z)
+
+[![Script | GTA 5 | Self-Made NPC Car Delivery Script](https://img.youtube.com/vi/a5n18_CbtiQ/maxresdefault.jpg)](https://youtu.be/a5n18_CbtiQ?si=SABjDidyb42jp09Z)
 
 ## 📦 Installation
 
