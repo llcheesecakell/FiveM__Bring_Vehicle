@@ -13,6 +13,11 @@ A lightweight FiveM client script for GTA V. When you hop out of your car and wa
 - Stuck detection — if the car gets stuck, the driver re-routes
 - Clean-up built in: if you get in the car yourself, or the resource stops, everything is removed
 
+## 🎬 See it in action
+
+Watch the script in action — my own video, "self made npc car delivery script":
+[▶️ Watch on YouTube](https://youtu.be/a5n18_CbtiQ?si=SABjDidyb42jp09Z)
+
 ## 📦 Installation
 
 1. Download the latest release (`FiveM__Bring_Vehicle-v1.0.0.zip`) or clone this repo.
