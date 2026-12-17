@@ -1,0 +1,66 @@
+FiveM__Bring_Vehicle  —  Proprietary Use-Only Licence
+Copyright (c) 2026  —  llcheesecakell. All rights reserved.
+
+
+"Software" means the source code, executable, scripts, documentation and other files in this repository.
+
+1. PERMITTED
+   You may view the source code, and you may download and run the Software for personal or internal use, free of charge.
+   You may make copies only as necessary to run it.
+   You may modify your own copy for personal or internal use only.
+   You may not use the Software to provide a paid service or product to others.
+
+2. NOT PERMITTED
+   Without prior written permission from the copyright holder, you may not:
+   a) share, publish, distribute, sublicense, sell, rent or lease the Software, in whole or in part, modified or unmodified, in source or any other form;
+   b) create or distribute derivative works, except for your own private modifications under section 1;
+   c) remove or alter this licence or any copyright notice;
+   d) present the Software or any part of it as your own work;
+   e) use the Software, or any part of it, to train an AI model or include it in a dataset;
+   f) use the copyright holder's name or username to endorse or promote any product or service. This does not prevent a truthful statement that the copyright holder is the author of the Software;
+   g) use the Software unlawfully, or to do anything unlawful;
+   h) use the Software to mislead any person, or to imply that the copyright holder endorses, approves, or is responsible for your use;
+   i) reverse engineer, decompile, or disassemble the Software, or attempt to do so, except where such a restriction is prohibited by applicable law.
+
+3. GITHUB
+   Nothing in this licence limits the rights that the GitHub Terms of Service give users to view and fork public repositories on GitHub.
+   A fork does not grant any additional rights under this licence.
+
+4. TERMINATION
+   This licence ends automatically if you break any of its terms.
+   If it ends, you must delete all copies of the Software and any modified versions.
+   Sections 2, 4, 5, 6, 7, 9, 10 and 11 survive termination.
+
+5. OWNERSHIP
+   The Software is licensed, not sold. The copyright holder retains all rights not expressly granted in this licence.
+
+6. NO WARRANTY AND ACCEPTANCE OF RISK
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ANY WARRANTY OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT.
+   By downloading, installing, or running the Software, you accept and agree that if anything occurs, such as a change to settings, damage to or interference with your device, data, or system, or any other problem, it is your responsibility. The copyright holder is not responsible or liable for any damage caused after running or using the Software. You use it entirely at your own risk.
+   By downloading, installing, or running the Software, you also confirm that you understand what the Software does and what it is capable of doing before you use it, and you accept the consequences of running it. The copyright holder is not responsible for anything that happens because of it.
+   To the maximum extent permitted by law, the copyright holder is not liable for any claim, damages, or other liability arising from the use of the Software, including any harm to your device, data, or system.
+   To the maximum extent permitted by law, the copyright holder's total liability under this licence shall not exceed the amount you paid for the Software, if any. The copyright holder is not liable for any indirect, incidental, consequential, special, or punitive damages, or for any loss of profits, data, or business, even if advised of the possibility of such damages.
+
+7. USER RESPONSIBILITY AND INDEMNITY
+   You are solely responsible for how you use the Software, including any decision to use it, modify it, or rely on it. You are responsible for any consequences of your use, including any misuse, misleading use, or unlawful use.
+   To the maximum extent permitted by law, the copyright holder is not responsible or liable for your use of the Software, for any claim, loss, damage, cost, or expense arising from it, or for any action taken by you or by anyone else using a copy you obtained or shared.
+   You agree to indemnify and hold harmless the copyright holder from any claim, loss, damage, cost, or expense, including reasonable legal costs, arising from your use or misuse of the Software.
+
+8. FUTURE VERSIONS
+   The copyright holder may release a later version of the Software under a different licence. That change does not alter the licence applying to a copy you already obtained.
+
+9. GENERAL
+   If any part of this licence is found unenforceable, the rest remains in effect.
+   If the copyright holder does not enforce a term, that does not waive the right to enforce it later.
+   You may not assign or transfer your rights under this licence. The copyright holder may assign or transfer their rights under this licence.
+   This licence is the entire agreement between you and the copyright holder for the Software.
+   The copyright holder has no obligation to provide support, maintenance, or updates for the Software.
+   To request permission for anything this licence does not allow, contact the copyright holder through GitHub (@llcheesecakell).
+
+10. NO DATA COLLECTION
+   The Software does not collect, retrieve, access, store, or transmit any personal data or any other information from your device, and does not send any information to the copyright holder or any third party. It runs locally on your device only.
+   The copyright holder is not responsible or liable for any claim that the Software collects personal data or accesses information on your device.
+
+11. DISPUTE RESOLUTION
+   If any dispute arises under this licence, the parties will first try to resolve it by discussion in good faith.
+   If they cannot resolve it by discussion, either party may take the dispute to court.
