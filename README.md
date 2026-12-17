@@ -68,7 +68,3 @@ Proprietary use-only — see [LICENSE](LICENSE). Free to use, please don't re-sh
 - 📸 Instagram: [@ll_cheesecake_ll](https://www.instagram.com/ll_cheesecake_ll)
 - 🎬 AI stuff: [@ll__celeste__ll](https://www.instagram.com/ll__celeste__ll)
 - ▶️ YouTube: [@ll_cheesecake_ll](https://www.youtube.com/@ll_cheesecake_ll)
-
----
-
-*Built with AI assistance, finished with a human heart.* 🍓
